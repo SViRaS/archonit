@@ -1,0 +1,1 @@
+const coinCapKey = '09ce3182d7ffda28582a08b8eebabe55dae7b6f8ae5f70a962a12e5aad2de30f';
